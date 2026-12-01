@@ -4,4 +4,3 @@ I am a senior product engineer with 12+ years of experience building products en
 
 - 🌐 Visit my [portfolio website](https://www.gaeldestrem.com) for more information and to get in touch.
 - 💼 Connect on [LinkedIn](https://linkedin.com/in/gaeldestrem).
-- 🐦 On [X](https://x.com/gaeldestrem).
